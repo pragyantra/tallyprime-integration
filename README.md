@@ -1,2 +1,2 @@
 # tallyprime-integration
- Pragyantra provides TallyPrime integration solutions that help businesses connect TallyPrime with other business applications, ERP systems, CRM platforms, APIs, and business workflows.
+TallyPrime integration solutions for businesses to connect accounting data with ERP, CRM, APIs and other business applications.
